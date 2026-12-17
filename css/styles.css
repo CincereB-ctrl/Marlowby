@@ -1,0 +1,229 @@
+/* CSS Reset */
+body, header, p, ul, li, h1, h2, div, 
+form, label, textarea, button, html, 
+img, figure, a, figcaption, main{
+margin: 0;
+padding: 0;
+}
+
+/* Basic styling */
+#hero-image{
+    max-width: 100%;
+    opacity: .6;
+}
+
+header{
+    background-image: url();
+}
+
+body{
+    background-color: #b9e2fbff;
+    color: black;
+}
+
+.desktop{
+    display: none;
+}
+
+/* Header /////////////////////////////////////////*/
+#header-text{
+    position: absolute;
+  top: 50%;
+  left: 38%;
+  transform: translate(-50%, -50%); /* Shifts text back by half its size to truly center it */
+  font-weight: bold;
+  padding: 35% 0 0 0;
+}
+figure{
+    max-width: 100%;
+}
+
+/* Mobile Nav /////////////////////////////////////*/
+nav{
+    position: sticky;
+    top: 0;
+}
+
+#mobile-nav{
+    background-color: #b9e2fbff;
+}
+
+#mobile-nav a{
+    color: black;
+}
+
+.navbar-toggler-icon{
+    background-color: #000;
+}
+
+.navbar button{
+    background-color: #fef66aff;
+    width: 10%;
+    height: 3em;
+}
+
+nav li{
+    font-weight: bold;
+    font-size: 20pt;
+}
+
+/* About us ///////////////////////////////////////*/
+.yellow{
+    background-color: #fef66aff;
+    border: 2px solid #000;
+    margin-bottom: .5em;
+    text-align: center;
+    max-width: 60%;
+    margin: 0 auto .5em;
+}
+
+.yellow + .text{
+    margin-bottom: 2em;
+    max-width: 80%;
+    font-size: 20pt;
+}
+
+#heading{
+    font-size: 30pt;
+}
+
+/* Buying the boxes ///////////////////////////////*/
+main figure{
+    background-color: #34c7fb7d;
+    border: 2px solid black;
+    margin: 0 auto 2em;
+    max-width: 90%;
+    display: block;
+    padding: 0 .2em 33em 0;
+}
+main figure img{
+    width: 90%;
+    margin: 0 5% 0 5%;
+    border: 2px solid #000;
+}
+
+#boxes figcaption{
+    font-size: 20pt;
+    max-width: 50%;
+    float: right;
+}
+
+.box-picture{
+    margin: 10% 0;
+    float: left;
+    width: 50%;
+}
+
+.box-picture p{
+    margin-left: 2em;
+}
+
+.money{
+    font-size: 30pt;
+}
+
+/* Le Button //////////////////////////////////////*/
+#order{
+    background-color: #fef66aff;
+    border: 1px solid black;
+    width: 50%;
+    height: 3em;
+    margin: 0 25% .8em;
+    font-size: 30pt;
+    color: #000;
+}
+
+/* What is in the boxes ///////////////////////////*/
+#whats-in-boxes{
+    background-color: #34c7fb7d;
+    border: 2px solid black;
+    margin: 0 auto 2em;
+    max-width: 90%;
+    display: block;
+    padding-bottom: 12.5em;
+}
+
+#whats-in-boxes #h2{
+    max-width: 50%;
+    float: left;
+    margin: 5em 0 0 2%;
+}
+
+#whats-in-boxes #p, #list{
+    float: right;
+    max-width: 45%;
+    border-left: 2px solid black;
+    padding-left: 1em;
+}
+
+#list{
+    padding-left: 10%;
+    padding-right: 30%;
+    font-size: 20pt;
+}
+
+/* Incramenting the boxes //////////////////////// */
+@media screen and (min-width: 511px)
+{
+    #fig2{
+        padding-bottom: 30em;
+    }
+}
+
+@media screen and (min-width: 549px)
+{
+    #fig2{
+        padding-bottom: 28em;
+    }
+}
+
+@media screen and (min-width: 570px)
+{
+    main figure{
+        padding-bottom: 30em;
+    }
+
+    #fig2{
+        padding-bottom: 28em;
+    }
+}
+
+@media screen and (min-width: 584px)
+{
+    #fig1{
+        padding-bottom: 28em;
+    }
+}
+
+@media screen and (min-width: 623px)
+{
+    #fig1{
+        padding-bottom: 25em;
+    }
+}
+
+/* Tablet///////////////////////////////////////// */
+@media screen and (min-width: 629px)
+{
+    .mobile{
+        display: none;
+    }
+
+    .desktop{
+        display: block;
+    }
+
+    #logo{
+        margin: 0 0 0 0;
+        z-index: 2;
+        position: absolute;
+    }
+    #hero-image{
+        /* margin-top: -21em; */
+        /* z-index: 2000; */
+    }
+}
+
+@media screen and (min-width: 1015px){
+
+}
