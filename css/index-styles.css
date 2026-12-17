@@ -6,8 +6,111 @@ margin: 0;
 padding: 0;
 }
 
+/* BODY ///////////////////////////////////////////////*/
+
+body {
+    background-color: #b9e2fbff;
+    font-family: Arial, sans-serif;
+    color: #000;
+}
+
+.desktop{
+    display: none;
+}
+
+
+/* HERO WRAPPER //////////////////////////////////////*/
+
+.hero-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+
+/* HEADER / LOGO /////////////////////////////////////*/
+
+header {
+    position: absolute;
+    top: -35px;
+    left: 5%;
+    z-index: 1;
+}
+
+#logo {
+    display: block;
+    height: 145px;
+    width: auto;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    object-fit: contain;
+}
+
+
+/* NAVIGATION BAR ////////////////////////////////////*/
+
+.navbar {
+    background-color: #b9e2fbff;
+    padding: 10px 3%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-nav .nav-link {
+    color: black;
+    font-size: 1.2em;
+    font-weight: bold;
+    font-family: Verdana, Arial, sans-serif;
+    margin-left: 25px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #64b4ff;
+}
+
+.navbar-nav .nav-link.active {
+    color: #64b4ff;
+}
+
+
+/* HERO SECTION //////////////////////////////////////*/
+
+#hero {
+    position: relative;
+    width: 100%;
+    margin-top: 0;
+}
+
+#hero img {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+    display: block;
+}
+
+#hero h2 {
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    width: 90%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 3em;
+}
+
+#hero h3 {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    width: 80%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.5em;
+}
+
 /* Basic styling */
-#hero-image{
+/* #hero-image{
     max-width: 100%;
     opacity: .6;
 }
@@ -23,23 +126,24 @@ body{
 
 .desktop{
     display: none;
-}
+} */
 
 /* Header /////////////////////////////////////////*/
-#header-text{
+/* #header-text{
     position: absolute;
   top: 50%;
   left: 38%;
   transform: translate(-50%, -50%); /* Shifts text back by half its size to truly center it */
-  font-weight: bold;
+  /* font-weight: bold;
   padding: 35% 0 0 0;
 }
 figure{
     max-width: 100%;
-}
+} */
+
 
 /* Mobile Nav /////////////////////////////////////*/
-nav{
+/* nav{
     position: sticky;
     top: 0;
 }
@@ -65,7 +169,7 @@ nav{
 nav li{
     font-weight: bold;
     font-size: 20pt;
-}
+} */
 
 /* About us ///////////////////////////////////////*/
 .yellow{
@@ -213,14 +317,36 @@ main figure img{
         display: block;
     }
 
-    #logo{
-        margin: 0 0 0 0;
-        z-index: 2;
+    #logo {
         position: absolute;
+        top: 480px;
+        left: 5px;
     }
-    #hero-image{
+
+    #hero h3 {
+        top: 55%;
+    }
+
+    #header-text{
+        margin: -50% 0 0 10%;
+        position: relative;
+    }
+
+    .yellow{
+        background: linear-gradient(to right, #34c7fb7d, #fef66aff);
+    }
+
+    .blue{
+        background: linear-gradient();
+    }
+
+    /* #hero-image{ */
         /* margin-top: -21em; */
         /* z-index: 2000; */
+    /* } */
+
+    #p{
+        height: 12.5em;
     }
 }
 
