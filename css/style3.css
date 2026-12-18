@@ -1,0 +1,218 @@
+
+/* BODY //////////////////////////////////////////////*/
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: #b9e2fbff;
+    font-family: Arial, sans-serif;
+    color: black;
+    height: 1500px;
+    margin: 0;
+}
+
+
+/* NAVIGATION BAR ////////////////////////////////////*/
+
+.navbar {
+    background-color: #d0e6f8;
+    padding: 10px 3%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-nav .nav-link {
+    color: black;
+    font-size: 1.2em;
+    font-weight: bold;
+    font-family: Verdana, Arial, sans-serif;
+    margin-left: 25px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #64b4ff;
+}
+
+.navbar-nav .nav-link.active {
+    color: #64b4ff;
+}
+
+
+/* CONTENT //////////////////////////////////////////*/
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 5%;
+}
+
+
+/* HEADING //////////////////////////////////////////*/
+
+.contact-text {
+    flex: 1;
+}
+
+.contact-text h1 {
+    font-size: 4.5em;
+}
+
+.contact-text p {
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+
+
+/* LOGO /////////////////////////////////////////////*/
+
+#logo {
+    position: absolute;
+    left: 1000px;
+    top: 100px;
+    height: 500px;
+    width: 800px;
+}
+
+
+/* GOOGLE MAP ///////////////////////////////////////*/
+
+.map-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.map {
+    position: absolute;
+    left: 50px;
+    top: 600px;
+    width: 1000px;
+    height: 800px;
+    border: 0;
+}
+
+
+/* MAIN TEXT CONTENT ////////////////////////////////*/
+
+.btn {
+    position: absolute;
+    left: 100px;
+    top: 400px;
+    width: 200px;
+    height: 40px;
+}
+
+.tel-link {
+    position: absolute;
+    left: 100px;
+    bottom: 580px;
+}
+
+#email {
+    position: absolute;
+    left: 100px;
+    bottom: 550px;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+#otherH {
+    position: absolute;
+    bottom: 100px;
+    right: 480px;
+    font-weight: bold;
+    font-size: 5em;
+}
+
+.othertxt {
+    position: absolute;
+    bottom: 10px;
+    right: 600px;
+}
+
+
+/* MOBILE VIEW //////////////////////////////////////*/
+
+@media screen and (max-width: 768px) {
+
+    /* NAV //////////////////*/
+
+    .content {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .contact-text h1 {
+        font-size: 3em;
+    }
+
+    .contact-text p {
+        font-size: 1em;
+    }
+
+    /* LOGO //////////////////*/
+
+    #logo {
+        display: none;
+    }
+
+    /* MAP //////////////////*/
+
+    .map {
+        width: 400px;
+        max-width: calc(100vw - 100px);
+        height: 400px;
+        top: 400px;
+        left: 50px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    /* MAIN TEXT CONTACT //////////////////*/
+
+    .tel-link {
+        position: absolute;
+        left: 150px;
+        bottom: 420px;
+    }
+
+    #email {
+        position: absolute;
+        left: 120px;
+        bottom: 400px;
+    }
+
+    .btn {
+        position: absolute;
+        left: 140px;
+        top: 320px;
+    }
+
+    body {
+        height: 900px;
+    }
+
+}
+
+
+/* TABLET AND SMALL DESKTOP ////////////////////////*/
+
+@media screen and (min-width: 630px) and (max-width: 1100px) {
+
+}
